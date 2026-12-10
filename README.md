@@ -4,9 +4,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/bots-14-ff7a1a?style=flat-square" alt="14 bots">
-  <img src="https://img.shields.io/badge/setup-one%20paste-111111?style=flat-square" alt="One paste">
+  <img src="https://img.shields.io/badge/setup-one%20paste-8b5cf6?style=flat-square" alt="One paste">
   <img src="https://img.shields.io/badge/price-free-2ea043?style=flat-square" alt="Free">
   <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT">
+  <a href="https://x.com/vartekxx"><img src="https://img.shields.io/badge/follow-%40vartekxx-1d9bf0?style=flat-square&logo=x&logoColor=white&labelColor=444444" alt="Follow @vartekxx on X"></a>
 </p>
 
 ## ⚡ What is this?
