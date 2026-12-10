@@ -1,0 +1,25 @@
+{
+  "slug": "cutter",
+  "name": "Cutter",
+  "group": "usage",
+  "tagline": "Saver decides when your bots run. Cutter makes every run smaller.",
+  "fixes": "Every run, reply and handoff is longer than it needs to be.",
+  "how": [
+    "Rewrites each bot's instructions to the shortest version that keeps every rule.",
+    "A fixed reply shape per bot: no recaps, no restating your question.",
+    "Unused tools switched off, dead routines paused, bot-to-bot handoffs in 3 lines."
+  ],
+  "runs": "One cut pass, then a Monday re-check. Its own target: under 1% of your week",
+  "commands": [
+    "restore [tool]",
+    "undo [bot]",
+    "undo all"
+  ],
+  "check": "The cut table shows before → after (est.) per bot. Every cut is tested on one real task.",
+  "pairs": [
+    "saver"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": null
+}

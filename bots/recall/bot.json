@@ -1,0 +1,22 @@
+{
+  "slug": "recall",
+  "name": "Recall",
+  "group": "memory",
+  "tagline": "Long chats make bots dumb. Recall moves memory into short files and restarts chats cleanly.",
+  "fixes": "Your bot gets worse the longer its chat gets.",
+  "how": [
+    "One shared.md plus one file per bot, max 60 lines each.",
+    "When you say \"no\" or \"I told you\", the fix goes to DON'T REPEAT at once.",
+    "At 40+ messages it writes a 20-line checkpoint and hands over to a fresh chat."
+  ],
+  "runs": "After every task, a daily trim, a Monday recall test",
+  "commands": [],
+  "check": "The Monday recall test asks each bot 3 questions about you. A miss gets its file fixed.",
+  "pairs": [
+    "clearhead",
+    "saver"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

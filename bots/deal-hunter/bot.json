@@ -1,0 +1,19 @@
+{
+  "slug": "deal-hunter",
+  "name": "Deal Hunter",
+  "group": "everyday",
+  "tagline": "Finds the real lowest price, flags fake discounts, never buys.",
+  "fixes": "Sales are full of fake \"was\" prices.",
+  "how": [
+    "10+ stores per item, exact model match only.",
+    "Real price = price + shipping + tax − coupons that really work.",
+    "90-day price history catches fake discounts. You get one ranked table and click buy yourself."
+  ],
+  "runs": "On demand",
+  "commands": [],
+  "check": "Every row shows the time the price was checked. Unverified prices are marked \"unverified\".",
+  "pairs": [],
+  "fill_in": true,
+  "credit": null,
+  "card": null
+}

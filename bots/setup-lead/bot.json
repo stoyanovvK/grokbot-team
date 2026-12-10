@@ -1,0 +1,22 @@
+{
+  "slug": "setup-lead",
+  "name": "Setup Lead",
+  "group": "setup",
+  "tagline": "Plans a team of 9 bots for your work, plus a one-week setup plan.",
+  "fixes": "You don't know which bots to build first.",
+  "how": [
+    "5 quick questions about your work, apps, day and usage.",
+    "A setup card per bot: job, instructions under 150 words, connectors, routine, handoffs.",
+    "Starts you with the 3 bots that save the most time this week."
+  ],
+  "runs": "Once (paste into a new chat or a new bot)",
+  "commands": [],
+  "check": "You get 9 setup cards and a day-by-day plan for the week.",
+  "pairs": [
+    "potato",
+    "saver"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": null
+}

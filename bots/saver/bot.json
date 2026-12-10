@@ -1,0 +1,26 @@
+{
+  "slug": "saver",
+  "name": "Saver",
+  "group": "usage",
+  "tagline": "One bot that makes your weekly limit last until the reset.",
+  "fixes": "Your weekly limit is gone by Wednesday.",
+  "how": [
+    "A daily allowance and a pace line. Bots are marked AHEAD, ON PACE or BEHIND.",
+    "A wake gate: a cheap \"anything new?\" check before any bot wakes up.",
+    "Small tasks wait in a batch queue. Big tasks get a price tag before they run."
+  ],
+  "runs": "2 checks a day (09:00, 17:00) plus a Monday report. Its own target: under 2% of your week",
+  "commands": [
+    "now",
+    "go",
+    "undo [bot]",
+    "undo all"
+  ],
+  "check": "The setup table (Bot · leak · fix · est. saving) comes first. Nothing changes until you say OK.",
+  "pairs": [
+    "cutter"
+  ],
+  "fill_in": true,
+  "credit": null,
+  "card": null
+}

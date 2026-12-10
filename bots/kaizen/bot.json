@@ -1,0 +1,25 @@
+{
+  "slug": "kaizen",
+  "name": "Kaizen",
+  "group": "quality",
+  "tagline": "Correct it once. Your GrokBot turns the fix into a rule.",
+  "fixes": "You fix the same mistakes again and again.",
+  "how": [
+    "Scores the last 10 tasks: 2 = used as is, 1 = you fixed it, 0 = you redid it.",
+    "The same correction 3 times becomes a one-line rule you approve.",
+    "Each rule is tested on the next 5 tasks and kept only if the score holds."
+  ],
+  "runs": "After every task, plus a Sunday review with max 3 edits as a diff",
+  "commands": [
+    "ok 1",
+    "ok 2",
+    "ok 3"
+  ],
+  "check": "Compare the weekly score with the baseline it saved on day one.",
+  "pairs": [
+    "kaizen-team"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

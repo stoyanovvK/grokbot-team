@@ -1,0 +1,27 @@
+{
+  "slug": "kaizen-team",
+  "name": "Kaizen Team",
+  "group": "quality",
+  "tagline": "Builds a team of up to 4 bots for your week. Each one learns from your corrections.",
+  "fixes": "You want a team, not one bot, and you want it to get better on its own.",
+  "how": [
+    "8 questions about your week, then max 4 bots. Nothing is built until you say \"go\".",
+    "The same rule loop as Kaizen. A rule that fits other bots is shared with your OK.",
+    "A bot under 1.2 for 3 weeks: it proposes to merge, retrain or pause it."
+  ],
+  "runs": "After every task, plus a Sunday review",
+  "commands": [
+    "go",
+    "ok 1",
+    "ok 2",
+    "ok 3"
+  ],
+  "check": "Each bot's weekly score vs last week is in the Sunday review.",
+  "pairs": [
+    "relay",
+    "kaizen"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "anchor",
+  "name": "Anchor",
+  "group": "memory",
+  "tagline": "Tell it once. It remembers, and shows which memories it used.",
+  "fixes": "Your bot forgets what you told it last week.",
+  "how": [
+    "Every memory is one line with an ID, a source and a date.",
+    "Every answer ends with \"Used: F12, P3\", so you can check it didn't guess.",
+    "A Sunday routine archives stale memories and quizzes you on 3 of them."
+  ],
+  "runs": "After every chat, plus a Sunday review",
+  "commands": [
+    "remember X",
+    "what do you remember about X",
+    "forget X",
+    "show my memory"
+  ],
+  "check": "Tell it 3 facts. Tomorrow, in a new chat, ask about them: the answer should cite their IDs.",
+  "pairs": [
+    "echo",
+    "relay"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "burn-rate",
+  "name": "Burn Rate",
+  "group": "usage",
+  "tagline": "Finds where your weekly limit leaks and tells you the day it runs out.",
+  "fixes": "You don't know which bot is eating your limit.",
+  "how": [
+    "Logs your usage % every 2 hours.",
+    "Burn rate and runway: \"at this pace you run out on Thursday\".",
+    "Alerts on spikes (5%+ in an hour) and slows the burn only with your OK."
+  ],
+  "runs": "Every 2 hours, a daily report, a weekly report before the reset",
+  "commands": [],
+  "check": "Before anything else it shows your usage %, the reset time and today's budget.",
+  "pairs": [
+    "saver",
+    "cutter"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

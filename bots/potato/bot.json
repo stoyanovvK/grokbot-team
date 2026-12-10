@@ -1,0 +1,24 @@
+{
+  "slug": "potato",
+  "name": "Potato",
+  "group": "setup",
+  "tagline": "One goal, one bot, taught how you think.",
+  "fixes": "Your bots do tasks, but nobody owns the goal.",
+  "how": [
+    "Interviews you until the goal is clear, then names itself.",
+    "You brain-dump your process by voice. It restates it in simple English until you're happy.",
+    "Learns how you decide from real examples, then connects apps and sets up a routine."
+  ],
+  "runs": "Once to set up, then on its own routine",
+  "commands": [
+    "go"
+  ],
+  "check": "Before it starts, it can explain your goal and process back to you, and you agree.",
+  "pairs": [
+    "setup-lead",
+    "kaizen"
+  ],
+  "fill_in": true,
+  "credit": "Based on Lauren Tan's (@poteto) article \"Automate Anything with Grok Bot\" (Nov 18, 2026): https://x.com/poteto/status/2123159537016533493",
+  "card": "card.png"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "mach",
+  "name": "Mach",
+  "group": "speed",
+  "tagline": "Makes your bots finish faster, and keeps a change only if the result didn't get worse.",
+  "fixes": "You wait too long for every answer.",
+  "how": [
+    "An audit of your 5 slowest tasks and what ate the time.",
+    "Speed rules: smallest model that passes, parallel steps, no browsing unless needed, ask once.",
+    "Every change is tested side by side against a saved baseline. Worse result: rolled back."
+  ],
+  "runs": "Every task, plus a Monday report",
+  "commands": [
+    "speed check",
+    "why was that slow?",
+    "roll back X",
+    "show my baseline"
+  ],
+  "check": "Mach starts by showing your 5 slowest tasks with time, steps, model and cost.",
+  "pairs": [
+    "cutter"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

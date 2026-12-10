@@ -1,0 +1,22 @@
+{
+  "slug": "echo",
+  "name": "Echo",
+  "group": "memory",
+  "tagline": "Your bots don't forget, they guess. Echo makes them ask instead.",
+  "fixes": "Your bot fills gaps with things that sound right but you never said.",
+  "how": [
+    "A 12-question interview becomes me.md, which you approve line by line.",
+    "After each task a bot says \"Here's what I learned\". Only your \"yes\" is saved.",
+    "Bots cite fact IDs like [W12], or ask you one question instead of guessing."
+  ],
+  "runs": "Once, then after every task, plus a Sunday digest",
+  "commands": [],
+  "check": "Ask a bot something about you it was never told. It should ask, not invent.",
+  "pairs": [
+    "anchor",
+    "relay"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

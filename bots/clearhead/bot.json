@@ -1,0 +1,30 @@
+{
+  "slug": "clearhead",
+  "name": "Clearhead",
+  "group": "usage",
+  "tagline": "Usage and memory in one bot: short files and lean runs.",
+  "fixes": "Long chats burn your limit and make your bots forget, both at once.",
+  "how": [
+    "Memory files per bot: FACTS · DECISIONS · OPEN TASKS · DON'T REPEAT.",
+    "Today's budget = % left ÷ days to reset, with alerts at 50%, 75% and 90%.",
+    "Chats over 40 messages get a checkpoint and a fresh start."
+  ],
+  "runs": "After every task, every 2 hours, a daily report, a Monday recall test",
+  "commands": [
+    "clearhead status",
+    "recall test",
+    "checkpoint [bot]",
+    "show [bot] memory",
+    "undo [bot]",
+    "pause clearhead",
+    "resume clearhead"
+  ],
+  "check": "It shows your usage %, the reset time and a recall test before it touches any bot.",
+  "pairs": [
+    "saver",
+    "cutter"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}

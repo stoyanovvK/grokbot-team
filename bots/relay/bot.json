@@ -1,0 +1,22 @@
+{
+  "slug": "relay",
+  "name": "Relay",
+  "group": "memory",
+  "tagline": "Your bots don't talk to each other. Relay gives them one source of truth and short handoffs.",
+  "fixes": "You copy-paste between bots and answer the same question twice.",
+  "how": [
+    "truth.md holds the facts every bot needs, each with a date and a source.",
+    "6-line handoff cards: FROM · TO · DONE · NEXT · FILES · QUESTIONS.",
+    "Two bots disagree on a price, date or name: it stops and shows you both."
+  ],
+  "runs": "On every handoff, an evening report, a Monday quiz",
+  "commands": [],
+  "check": "The evening report lists any question you had to answer twice. That number should drop.",
+  "pairs": [
+    "recall",
+    "kaizen-team"
+  ],
+  "fill_in": false,
+  "credit": null,
+  "card": "card.png"
+}
